@@ -11,7 +11,7 @@ practice.ipynb	Python practice covering arithmetic operators, order of operation
 1. Mama Mboga Shop (shop.ipynb)
 The notebook demonstrates:
 - Displaying a shop welcome message.
-- Storing and displaying prices for sukuma, tomatoes, and onions.
+- Storing and displaying prices for sukuma, tomatoes, and onions
 - Accepting a customer's name and greeting them.
 - Accepting an item and quantity, then calculating the total price.
 
